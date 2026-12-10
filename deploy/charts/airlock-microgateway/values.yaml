@@ -48,10 +48,10 @@ image:
   # -- Image repository from which to pull the Airlock Microgateway Operator image.
   repository: "quay.io/airlock/microgateway-operator"
   # -- Image tag to pull.
-  tag: "5.2.3"
+  tag: "5.2.4"
   # -- SHA256 image digest to pull (in the format "sha256:c79ee3f85862fb386e9dd62b901b607161d27807f512d7fbdece05e9ee3d7c63").
   # Overrides tag when specified.
-  digest: "sha256:16c306bcb49f70488986cbaea5e3c85058f363aaddef88fbf82b1cd4c239d07a"
+  digest: "sha256:4909d02542ee5e230ade00a7ae909377faff6c4be716020647448ba7ef925d81"
   # -- Pull policy for this image.
   pullPolicy: IfNotPresent
 # -- Labels to add to all operator Pods.
@@ -111,10 +111,10 @@ config:
     # -- Image repository from which to pull the Airlock Microgateway Engine image.
     repository: "quay.io/airlock/microgateway-engine"
     # -- Image tag to pull.
-    tag: "5.2.3"
+    tag: "5.2.4"
     # -- SHA256 image digest to pull (in the format "sha256:a3051f42d3013813b05f7513bb86ed6a3209cb3003f1bb2f7b72df249aa544d3").
     # Overrides tag when specified.
-    digest: "sha256:48a999fc7c62cbb369a8119890b5036d653aebc73bc0e2e214cf87f513bd86d6"
+    digest: "sha256:0ff69a44e90180cc88a0c7345a598f35fdb65c939f58a1651ba892c812312948"
     # -- Pull policy for this image.
     pullPolicy: IfNotPresent
   # Specifies the Airlock Microgateway Session Agent image.
@@ -122,10 +122,10 @@ config:
     # -- Image repository from which to pull the Airlock Microgateway Session Agent image.
     repository: "quay.io/airlock/microgateway-session-agent"
     # -- Image tag to pull.
-    tag: "5.2.3"
+    tag: "5.2.4"
     # -- SHA256 image digest to pull (in the format "sha256:a3051f42d3013813b05f7513bb86ed6a3209cb3003f1bb2f7b72df249aa544d3").
     # Overrides tag when specified.
-    digest: "sha256:fd069ae9ff7e4d5279aaa4d55b8df7019475d2f3ed4077b77f035006c817263a"
+    digest: "sha256:35345961cff1b8915268c8897a52acb4a6136d1298b1178ef560c5d6c8ced1fe"
     # -- Pull policy for this image.
     pullPolicy: IfNotPresent
   # Configures PodMonitor resources for Gateway Pods.

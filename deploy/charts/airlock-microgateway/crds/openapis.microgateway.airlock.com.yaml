@@ -5,7 +5,7 @@ metadata:
     controller-gen.kubebuilder.io/version: v0.22.0
   labels:
     app.kubernetes.io/name: airlock-microgateway-operator
-    app.kubernetes.io/version: 5.2.3
+    app.kubernetes.io/version: 5.2.4
   name: openapis.microgateway.airlock.com
 spec:
   group: microgateway.airlock.com
@@ -81,7 +81,7 @@ spec:
                       description: schema configures the OpenAPI specification.
                       properties:
                         source:
-                          description: source specifies the OpenAPI v3.0 specification to be enforced.
+                          description: source specifies the OpenAPI v3 specification to be enforced.
                           properties:
                             configMapRef:
                               description: |-
@@ -114,7 +114,9 @@ spec:
                       description: validation specifies the patterns for the validation behavior.
                       properties:
                         authentication:
-                          description: authentication defines the settings for the authentication scheme.
+                          description: |-
+                            authentication defines the settings for the authentication scheme.
+                            Note: Only configurable with `engine` set to `LegacyV1`.
                           properties:
                             oAuth2:
                               description: oAuth2 specifies the OAuth2 parameters.
@@ -169,6 +171,20 @@ spec:
                                   type: object
                               type: object
                           type: object
+                        engine:
+                          default: LegacyV1
+                          description: |-
+                            engine selects the engine that validates requests and responses against the OpenAPI specification.
+                            It is ignored by Microgateway <5.3. It was made available in 5.2 CRDs to facilitate migration to >= 5.3.
+
+                            Note: This field should be set explicitly before upgrading from versions <5.3 to prevent breaking behavior changes after the upgrade.
+
+                            In versions prior to 5.3, the `LegacyV1` engine is always used. In 5.3, the default engine changes to `V2`.
+
+                            To maintain the previous behavior, explicitly set this field to `LegacyV1` before upgrading.
+                          enum:
+                            - LegacyV1
+                          type: string
                       type: object
                   required:
                     - schema

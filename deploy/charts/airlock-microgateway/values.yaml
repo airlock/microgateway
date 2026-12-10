@@ -48,10 +48,10 @@ image:
   # -- Image repository from which to pull the Airlock Microgateway Operator image.
   repository: "quay.io/airlock/microgateway-operator"
   # -- Image tag to pull.
-  tag: "5.1.9"
+  tag: "5.1.10"
   # -- SHA256 image digest to pull (in the format "sha256:c79ee3f85862fb386e9dd62b901b607161d27807f512d7fbdece05e9ee3d7c63").
   # Overrides tag when specified.
-  digest: "sha256:8c530eb3ca70d116d9fe281f028132afc1b05d1af35e02b1145f08550c5d5005"
+  digest: "sha256:6ec8aee9f32c094f029e59d0c01584442f7b8b611223b5dea521a3ce47216c02"
   # -- Pull policy for this image.
   pullPolicy: IfNotPresent
 # -- Labels to add to all operator Pods.
@@ -111,10 +111,10 @@ config:
     # -- Image repository from which to pull the Airlock Microgateway Engine image.
     repository: "quay.io/airlock/microgateway-engine"
     # -- Image tag to pull.
-    tag: "5.1.9"
+    tag: "5.1.10"
     # -- SHA256 image digest to pull (in the format "sha256:a3051f42d3013813b05f7513bb86ed6a3209cb3003f1bb2f7b72df249aa544d3").
     # Overrides tag when specified.
-    digest: "sha256:5aca609ba61101728cf6fe1cc2fbe0865397f1bb65205e3b1f5fd7380aa7e3ad"
+    digest: "sha256:bc4a9d67fae08628c7d9c680e738d580766f7a248b066b94bd55ca32f7a6a9ce"
     # -- Pull policy for this image.
     pullPolicy: IfNotPresent
   # Specifies the Airlock Microgateway Session Agent image.
@@ -122,10 +122,10 @@ config:
     # -- Image repository from which to pull the Airlock Microgateway Session Agent image.
     repository: "quay.io/airlock/microgateway-session-agent"
     # -- Image tag to pull.
-    tag: "5.1.9"
+    tag: "5.1.10"
     # -- SHA256 image digest to pull (in the format "sha256:a3051f42d3013813b05f7513bb86ed6a3209cb3003f1bb2f7b72df249aa544d3").
     # Overrides tag when specified.
-    digest: "sha256:e32c4f4932213af7dada17254b731fe0754dbe20db5eb3e01adf4b5cf980d41e"
+    digest: "sha256:94937a91c943cbf3a6caa5d75389506fbd585a3311b31cd4341c974db8311908"
     # -- Pull policy for this image.
     pullPolicy: IfNotPresent
   # Configures PodMonitor resources for Gateway Pods.

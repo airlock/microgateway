@@ -31,7 +31,7 @@
     # Install the Operator
     helm install airlock-microgateway \
       oci://quay.io/airlockcharts/microgateway \
-      --version '5.0.12' \
+      --version '5.0.13' \
       -n airlock-microgateway-system \
       --wait
     ```
